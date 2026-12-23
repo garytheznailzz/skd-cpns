@@ -21,13 +21,6 @@ const WORLDS = []; for (let m = 1; m < 256; m++) { const w = [...Array(8).keys()
 const entails = (pr, c) => WORLDS.filter(w => pr.every(p => holds(p, w))).every(w => holds(c, w));
 const PRS = [[['all', 0, 1], ['all', 1, 2]], [['all', 0, 1], ['no', 1, 2]], [['all', 1, 2], ['some', 0, 1]], [['no', 1, 2], ['some', 0, 1]], [['all', 0, 1], ['not', 2, 1]], [['all', 1, 0], ['some', 1, 2]]];
 function sil(k) {
-  if (k.r() < .4) {
-    const [p, q, s] = k.pick([[['hujan turun', 'hujan tidak turun'], ['jalan basah', 'jalan tidak basah'], ['pengendara melambat', 'pengendara tidak melambat']], [['anggaran disetujui', 'anggaran tidak disetujui'], ['pelatihan dilaksanakan', 'pelatihan tidak dilaksanakan'], ['peserta mendapat sertifikat', 'peserta tidak mendapat sertifikat']], [['stok habis', 'stok tidak habis'], ['toko memesan barang', 'toko tidak memesan barang'], ['gudang menerima kiriman', 'gudang tidak menerima kiriman']]]);
-    const cap = x => x[0].toUpperCase() + x.slice(1), tol = k.r() < .5;
-    const pr = `Jika ${p[0]}, maka ${q[0]}. Jika ${q[0]}, maka ${s[0]}. `;
-    return tol ? { q: pr + `Ternyata ${s[1]}. Simpulan yang pasti benar adalah …`, o: [cap(p[1]), cap(p[0]), cap(q[0]), cap(`${p[0]}, tetapi ${q[1]}`), 'Tidak dapat disimpulkan'], e: `Rantainya menjadi: jika ${p[0]}, maka ${s[0]}. Karena akibatnya tidak terjadi, sebabnya juga tidak terjadi (modus tollens): ${p[1]}.` }
-      : { q: pr + `Ternyata ${p[0]}. Simpulan yang pasti benar adalah …`, o: [cap(s[0]), cap(s[1]), cap(q[1]), cap(`${q[0]}, tetapi ${s[1]}`), 'Tidak dapat disimpulkan'], e: `Rantainya menjadi: jika ${p[0]}, maka ${s[0]}. Sebabnya terjadi, sehingga akibatnya pasti terjadi (modus ponens): ${s[0]}.` };
-  }
   const G = k.mix(k.pick(GROUPS)), pr = k.pick(PRS), all = [];
   for (const t of ['all', 'no', 'some', 'not']) for (const [a, b] of [[0, 2], [2, 0]]) all.push([t, a, b]);
   const ok = all.filter(c => entails(pr, c)), rank = { all: 0, no: 0, not: 1, some: 2 }; ok.sort((x, y) => rank[x[0]] - rank[y[0]]);

@@ -1,10 +1,10 @@
 // Roadmap harian SKD. File yang sama dipakai di Bloom Board (data/skd.js).
-// Senin-Sabtu: blok 1 buku 60 menit, blok 2 soal 45 menit, blok 3 catatan salah 20 menit. Minggu: simulasi 100 menit + bedah.
+// Senin-Sabtu: blok 1 buku 60 menit, blok 2 pelatih dan soal 45 menit, blok 3 asah kelemahan dan tanya ulang 30 menit. Minggu: simulasi 100 menit + bedah.
 window.SKD = window.SKD || {};
 SKD.phases = [['2026-12-24', '2027-01-09', 'Fase 1 · Kenal semua materi', 'Setiap submateri disentuh sekali. Belum perlu cepat.'], ['2027-01-10', '2027-01-23', 'Fase 2 · Kuatkan', 'Putaran kedua dengan waktu dibatasi, titik lemah didahulukan.'], ['2027-01-24', '2027-01-31', 'Fase 3 · Tuntaskan buku', 'Buku selesai 28 Januari. Tiga hari sisanya cadangan.']];
 // [tanggal, judul, submateri, tipe]. tipe: h = hari biasa, s = simulasi, c = cadangan
 SKD.roadmap = [
-  ['2026-12-24', 'Mulai: isi data buku, lalu silogisme', ['sil'], 'h'], ['2026-12-25', 'Pancasila dan UUD 1945', ['kon'], 'h'], ['2026-12-26', 'Berhitung cepat', ['hit'], 'h'],
+  ['2026-12-24', 'Mulai: isi data buku, lalu jika–maka', ['jik'], 'h'], ['2026-12-25', 'Pancasila dan UUD 1945', ['kon'], 'h'], ['2026-12-26', 'Berhitung cepat', ['hit'], 'h'],
   ['2026-12-27', 'Simulasi 1: ukur titik awal', [], 's', 'app'],
   ['2026-12-28', 'NKRI, Bhinneka, dan deret angka', ['kon', 'der'], 'h'], ['2026-12-29', 'Nasionalisme dan perbandingan kuantitatif', ['nas', 'ban'], 'h'], ['2026-12-30', 'Integritas dan soal cerita', ['int', 'cer'], 'h'], ['2026-12-31', 'Bela negara dan soal cerita', ['bel', 'cer'], 'h'], ['2027-01-01', 'Bahasa Indonesia dan penalaran induktif', ['bin', 'ind'], 'h'], ['2027-01-02', 'Bahasa Indonesia dan analitis', ['bin', 'ana'], 'h'],
   ['2027-01-03', 'Simulasi 2: CAT resmi BKN', [], 's', 'bkn'],
@@ -17,3 +17,5 @@ SKD.roadmap = [
   ['2027-01-25', 'Tuntaskan buku dan titik lemah', 'weak', 'h'], ['2027-01-26', 'Tuntaskan buku dan TWK campuran', ['kon', 'nas', 'int', 'bel', 'bin'], 'h'], ['2027-01-27', 'Tuntaskan buku dan TKP campuran', ['yan', 'jej', 'sos', 'tik', 'pro', 'rad'], 'h'], ['2027-01-28', 'Hari terakhir buku', 'weak', 'h'],
   ['2027-01-29', 'Cadangan: selesaikan halaman tertinggal', 'weak', 'c'], ['2027-01-30', 'Simulasi 6: CAT resmi BKN', [], 's', 'bkn'], ['2027-01-31', 'Cadangan ringan: baca catatan salah', 'weak', 'c']
 ];
+// latihan kelemahan harian (blok 3)
+SKD.asah = {'2026-12-24': 'bac', '2026-12-25': 'kec', '2026-12-26': 'tab', '2026-12-28': 'sil', '2026-12-29': 'kec', '2026-12-30': 'bac', '2026-12-31': 'tab', '2027-01-01': 'jik', '2027-01-02': 'kec', '2027-01-04': 'bac', '2027-01-05': 'sil', '2027-01-06': 'tab', '2027-01-07': 'kec', '2027-01-08': 'bac', '2027-01-09': 'jik', '2027-01-11': 'tab', '2027-01-12': 'kec', '2027-01-13': 'bac', '2027-01-14': 'sil', '2027-01-15': 'tab', '2027-01-16': 'jik', '2027-01-18': 'bac', '2027-01-19': 'kec', '2027-01-20': 'sil', '2027-01-21': 'tab', '2027-01-22': 'bac', '2027-01-23': 'jik', '2027-01-25': 'tab', '2027-01-26': 'bac', '2027-01-27': 'kec', '2027-01-28': 'sil', '2027-01-29': 'bac', '2027-01-31': 'jik'};

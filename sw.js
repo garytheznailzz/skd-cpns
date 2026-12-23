@@ -1,6 +1,6 @@
 // Ambil versi terbaru dari jaringan; saat offline pakai salinan tersimpan.
-const CACHE = 'skd2027-v1';
-const FILES = ['./', './index.html', './css/app.css?v=1', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png', './js/gen.js?v=1', './js/firebase-config.js?v=1', './js/app.js?v=1', ...['kisi', 'roadmap', 'twk', 'tkp', 'induktif', 'sumber'].map(f => `./data/${f}.js?v=1`)];
+const CACHE = 'skd2027-v2';
+const FILES = ['./', './index.html', './css/app.css?v=2', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png', './js/gen.js?v=2', './js/gen2.js?v=2', './js/firebase-config.js?v=2', './js/app.js?v=2', ...['kisi', 'roadmap', 'twk', 'tkp', 'induktif', 'sumber', 'materi', 'bacaan', 'strategi'].map(f => `./data/${f}.js?v=2`)];
 self.addEventListener('install', e => e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)).then(() => self.skipWaiting())));
 self.addEventListener('activate', e => e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k.startsWith('skd2027-') && k !== CACHE).map(k => caches.delete(k)))).then(() => self.clients.claim())));
 self.addEventListener('fetch', e => {
