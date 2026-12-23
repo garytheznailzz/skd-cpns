@@ -1,0 +1,1 @@
+{ "name": "SKD 2027", "short_name": "SKD 2027", "lang": "id", "start_url": "./", "display": "standalone", "background_color": "#f8fbfd", "theme_color": "#cfe3f5", "icons": [ { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" }, { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" } ] }
