@@ -34,6 +34,7 @@ SKD.refs = {
   UUD: ['UUD 1945', 'https://peraturan.bpk.go.id/Details/101646/uud-no--'], K674: ['KepmenPANRB 674/2026', SKD.decree],
   UU24: ['UU 24/2009', 'https://peraturan.bpk.go.id/Details/38661/uu-no-24-tahun-2009'], PSDN: ['UU 23/2019', 'https://peraturan.bpk.go.id/Details/123685/uu-no-23-tahun-2019'],
   UU28: ['UU 28/1999', 'https://peraturan.bpk.go.id/Details/45345/uu-no-28-tahun-1999'], TIPIKOR: ['UU 20/2001', 'https://peraturan.bpk.go.id/Details/44900/uu-no-20-tahun-2001'],
+  UU25: ['UU 25/2009', 'https://peraturan.bpk.go.id/Details/38748/uu-no-25-tahun-2009'], UU27: ['UU 27/2022', 'https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022'], UU5: ['UU 5/2018', 'https://peraturan.bpk.go.id/Details/82689/uu-no-5-tahun-2018'],
   UU12: ['UU 12/2011', 'https://peraturan.bpk.go.id/Details/39188/uu-no-12-tahun-2011'], UU23: ['UU 23/2014', 'https://peraturan.bpk.go.id/Details/38685/uu-no-23-tahun-2014'], UU20: ['UU 20/2023', 'https://peraturan.bpk.go.id/Details/269470/uu-no-20-tahun-2023'],
   KPK1: ['Peraturan KPK 1/2026', 'https://peraturan.go.id/files/peraturan-kpk-no-1-tahun-2026.pdf'], ACLC: ['ACLC KPK', 'https://aclc.kpk.go.id/aksi-informasi/Eksplorasi/20230801-mengenal-korupsi-kolusi-dan-nepotisme-serta-contoh-contohnya'],
   ACLC9: ['ACLC KPK', 'https://aclc.kpk.go.id/aksi-informasi/Eksplorasi/20230815-memelihara-integritas-di-lingkup-korporasi-swasta'],
