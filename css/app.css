@@ -636,3 +636,6 @@ table.soal{width:100%;background:#fff;color:var(--ink)}table.soal caption{text-a
 textarea{width:100%;font:inherit;padding:10px 12px;border:1.5px solid var(--line);border-radius:12px;background:#fff;color:inherit}
 @media(max-width:600px){.hari article{grid-template-columns:1fr;gap:8px}.lead,.baca{font-size:17px}}
 body.fokus .top{position:static}body.fokus .qtop{top:0}
+.figs{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0}.figs svg{width:96px;height:96px}
+.babs{display:grid;gap:6px;padding-left:24px}.babs .link{background:none;border:0;padding:4px 0;font:inherit;color:var(--brick);text-decoration:underline;text-align:left;cursor:pointer}
+.sesi .qcard h1{font-size:clamp(26px,5vw,36px);margin:0 0 10px}
