@@ -648,3 +648,7 @@ body.fokus .top{position:relative}body.fokus .qtop{top:0}
 .jam li.jeda{background:none;color:var(--mute);padding-block:3px}
 .jam li.ok small{color:var(--ok);font-weight:700}
 .jam li.on{border-color:var(--brick);background:var(--pink2)}
+.kejar{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;justify-content:center;padding:10px 16px;background:var(--warn2);color:var(--warn);font-size:15px}
+.kejar[hidden]{display:none}
+label.cek{display:flex;gap:10px;align-items:flex-start;cursor:pointer}
+label.cek input{width:20px;height:20px;flex:none;margin-top:2px}
